@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Mi Abarrote</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #FFFFFF;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* MENÚ */
+        header {
+            background: #FFFFFF;
+            border-bottom: 1px solid #E0E0E0;
+            padding: 15px 0;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            font-size: 32px;
+            color: #6A994E;
+        }
+
+        .logo-text h1 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 24px;
+            color: #333333;
+            line-height: 1;
+        }
+
+        .logo-text p {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333333;
+            font-weight: 500;
+            font-size: 15px;
+            padding-bottom: 3px;
+            transition: all 0.3s;
+        }
+
+        .nav-links a.active {
+            color: #6A994E;
+            border-bottom: 2px solid #6A994E;
+        }
+
+        .nav-links a:hover {
+            color: #6A994E;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .nav-icons i {
+            font-size: 20px;
+            color: #333333;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .nav-icons i:hover {
+            color: #6A994E;
+        }
+
+        .cart {
+            position: relative;
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #6A994E;
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            font-size: 11px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        /* Responsive para móvil */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .logo-text h1 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- MENÚ -->
+    <header>
+        <div class="container nav">
+            <div class="logo">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div class="logo-text">
+                    <h1>Mi Abarrote</h1>
+                    <p>De todo, cerca de ti</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="inicio.html" >Inicio</a></li>
+                <li><a href="categoria.html">Categorías</a></li>
+                <li><a href="ofertas.html"class="active">Ofertas</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="nav-icons">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <div class="cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banner - Mi Abarrote</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* BANNER */
+        .banner {
+            background: #F2F7F0; /* Fondo beige verdoso */
+            padding: 60px 0 40px;
+        }
+
+        .banner-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .banner-text h2 {
+            font-family: 'Patrick Hand', cursive;
+            font-size: 42px;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            color: #333333;
+        }
+
+        .banner-text h2 span {
+            color: #6A994E; /* Verde para "siempre cerca de ti" */
+        }
+
+        .banner-text p {
+            color: #555555;
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #6A994E; /* Verde principal */
+            color: white;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn:hover {
+            background: #386641; /* Verde oscuro al pasar el mouse */
+        }
+
+        .banner-img {
+            text-align: center;
+            position: relative;
+        }
+
+        .banner-img img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Puntos del carrusel */
+        .dots {
+            display: flex;
+            gap: 8px;
+            margin-top: 30px;
+            justify-content: flex-start;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #CCCCCC; /* Gris para inactivos */
+            cursor: pointer;
+        }
+
+        .dot.active {
+            background: #6A994E; /* Verde para el activo */
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .banner-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .banner-text h2 {
+                font-size: 32px;
+            }
+            .dots {
+                justify-content: center;
+            }
+            .banner {
+                padding: 40px 0 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- BANNER -->
+    <section class="banner">
+        <div class="container banner-content">
+            <div class="banner-text">
+                <h2>Todo lo que necesitas, <br><span>siempre cerca de ti</span></h2>
+                <p>Los mejores productos de abarrotes con calidad y al mejor precio.</p>
+                <a href="#productos" class="btn">Ver productos</a>
+                <div class="dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+            <div class="banner-img">
+                <!-- Reemplaza este link con tu imagen de la canasta -->
+                <img src="img/canasta.jpg" alt="Canasta verde con arroz, azúcar, aceite y otros abarrotes">
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuerpo - Mi Abarrote</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333333;
+            background: #FFFFFF;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 50px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-family: 'Patrick Hand', cursive;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60%;
+            height: 3px;
+            background: #6A994E;
+            margin: 5px auto 0;
+        }
+
+        /* CATEGORÍAS */
+        .categorias {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .categoria-card {
+            border: 1px solid #E0E0E0;
+            border-radius: 8px;
+            padding: 20px 10px;
+            text-align: center;
+            transition: box-shadow 0.3s;
+        }
+
+        .categoria-card:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .categoria-card img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .categoria-card p {
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        /* PRODUCTOS DESTACADOS */
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .producto-card {
+            border: 1px solid #E0E0E0;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            transition: box-shadow 0.3s;
+        }
+
+        .producto-card:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .producto-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .producto-card h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .producto-card .precio {
+            color: #6A994E;
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .btn {
+            background: #6A994E;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.3s;
+            width: 100%;
+        }
+
+        .btn:hover {
+            background: #386641;
+        }
+
+        /* BENEFICIOS */
+        .beneficios {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 50px;
+            border: 1px solid #E0E0E0;
+            border-radius: 8px;
+            padding: 25px;
+        }
+
+        .beneficio {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .beneficio i {
+            font-size: 28px;
+            color: #6A994E;
+        }
+
+        .beneficio-text h4 {
+            font-size: 14px;
+            margin-bottom: 3px;
+            font-weight: 600;
+        }
+
+        .beneficio-text p {
+            font-size: 12px;
+            color: #666;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .categorias, .productos, .beneficios {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .categorias, .productos, .beneficios {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- CUERPO -->
+    <main>
+        <!-- CATEGORÍAS -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Categorías</h2>
+                <div class="categorias">
+                    <div class="categoria-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Despensa -->
+                        <img src="img/ft1.jpg" alt="Despensa">
+                        <p>costilla de cerdo</p>
+                    </div>
+                    <div class="categoria-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Bebidas -->
+                        <img src="img/ft2.jpg" alt="Bebidas">
+                        <p>detergente swift</p>
+                    </div>
+                    <div class="categoria-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Limpieza -->
+                        <img src="img/ft3.jpg" alt="Limpieza">
+                        <p>cereal hojuelas tostadas</p>
+                    </div>
+                    <div class="categoria-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Higiene Personal -->
+                        <img src="img/ft4.jpg" alt="Higiene Personal">
+                        <p>crema de marisco </p>
+                    </div>
+                    <div class="categoria-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Bebé -->
+                        <img src="img/ft5.jpg" alt="Bebé">
+                        <p>piolindo alitas de pollo </p>
+                    </div>
+                    <div class="categoria-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Mascotas -->
+                        <img src="img/ft6.jpg" alt="Mascotas">
+                        <p>carne de res para asar</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCTOS DESTACADOS -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Productos destacados</h2>
+                <div class="productos">
+                    <div class="producto-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Arroz -->
+                        <img src="img/ft3.jpg" alt="Arroz Súper Extra 1 kg">
+                        <h3>rebaja</h3>
+                        <p class="precio">$22.00</p>
+                        <button class="btn">Agregar al carrito</button>
+                    </div>
+                    <div class="producto-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Aceite -->
+                        <img src="img/ft5.jpg" alt="Aceite Vegetal 900 ml">
+                        <h3>rebaja</h3>
+                        <p class="precio">$28.00</p>
+                        <button class="btn">Agregar al carrito</button>
+                    </div>
+                    <div class="producto-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Papel Higiénico -->
+                        <img src="img/ft4.jpg" alt="Papel Higiénico 4 rollos">
+                        <h3>rebaja</h3>
+                        <p class="precio">$18.00</p>
+                        <button class="btn">Agregar al carrito</button>
+                    </div>
+                    <div class="producto-card">
+                        <!-- CAMBIA AQUÍ: Imagen de Detergente -->
+                        <img src="img/ft1.jpg" alt="Detergente en polvo 1 kg">
+                        <h3>rebaja</h3>
+                        <p class="precio">$30.00</p>
+                        <button class="btn">Agregar al carrito</button>
+                    </div>
+                </div>
+
+                <!-- BENEFICIOS -->
+                <div class="beneficios">
+                    <div class="beneficio">
+                        <i class="fa-solid fa-truck"></i>
+                        <div class="beneficio-text">
+                            <h4>Envíos a domicilio</h4>
+                            <p>Rápido y seguro</p>
+                        </div>
+                    </div>
+                    <div class="beneficio">
+                        <i class="fa-solid fa-tag"></i>
+                        <div class="beneficio-text">
+                            <h4>Precios bajos</h4>
+                            <p>Todos los días</p>
+                        </div>
+                    </div>
+                    <div class="beneficio">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div class="beneficio-text">
+                            <h4>Productos de calidad</h4>
+                            <p>Garantizados</p>
+                        </div>
+                    </div>
+                    <div class="beneficio">
+                        <i class="fa-solid fa-credit-card"></i>
+                        <div class="beneficio-text">
+                            <h4>Pagos seguros</h4>
+                            <p>Compra con confianza</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
+<footer class="footer">
+    <div class="footer-container">
+      <!-- Columna 1: Logo y descripción -->
+      <div class="footer-col brand">
+        <div class="footer-logo">
+          <img src="img/logo.jpg" alt="Mi Abarrote" class="logo-icon">
+          <div>
+            <h3>Mi Abarrote</h3>
+            <p>De todo, cerca de ti</p>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Tu tienda de abarrotes de confianza. Encuentra productos de calidad,
+          al mejor precio y con el mejor servicio.
+        </p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+  
+      <!-- Columna 2: Enlaces -->
+      <div class="footer-col">
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Categorías</a></li>
+          <li><a href="#">Ofertas</a></li>
+          <li><a href="#">Nosotros</a></li>
+          <li><a href="#">Contacto</a></li>
+          <li><a href="#">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+  
+      <!-- Columna 3: Información -->
+      <div class="footer-col">
+        <h4>Información</h4>
+        <ul class="footer-contact">
+          <li>
+            <i class="fas fa-map-marker-alt"></i>
+            Av. Siempre Viva 123,<br>Col. Centro, Ciudad
+          </li>
+          <li>
+            <i class="fas fa-phone"></i>
+            55 1234 5678
+          </li>
+          <li>
+            <i class="fas fa-envelope"></i>
+            hola@miabarrote.com
+          </li>
+        </ul>
+      </div>
+  
+      <!-- Columna 4: Horario -->
+      <div class="footer-col">
+        <h4>Horario</h4>
+        <ul class="footer-hours">
+          <li>
+            <i class="far fa-clock"></i>
+            <div>
+              <strong>Lunes a Sábado</strong><br>
+              8:00 am - 9:00 pm
+            </div>
+          </li>
+          <li>
+            <div>
+              <strong>Domingo</strong><br>
+              9:00 am - 3:00 pm
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>© 2024 Mi Abarrote. Todos los derechos reservados.</p>
+    </div>
+  </footer>
